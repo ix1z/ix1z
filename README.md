@@ -6,4 +6,3 @@ I mostly make fun stuff or whatever pops into my head.
 i do python and gym sometimes.
 
 
-
